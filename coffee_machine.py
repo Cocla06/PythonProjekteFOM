@@ -11,20 +11,22 @@ coffee_dict = {
 # currency --> euro €
 currency = "€"
 
-# Funtion for payment
+
+
+def main():
+    print_menu(coffee_dict, currency)
+    choice = get_user_choice()
+    price = process_choice(choice, coffee_dict, currency)
+
+    if price is not None:
+        payment_function(price, currency)
+
+
+
 def payment_function(preis, currency):
     print("Your total is " + preis + currency + ".")
     print("Payment is possible with following coins:")
     print("0.10, 0.20, 0.50, 1.0, 2.0")
-
-# dictionary for coffe types
-coffee_dict = {
-    "Latte": 5,
-    "Espresso": 3,
-    "Cappuccino": 4.5
-}
-
-# currency --> euro €
 
 def print_menu(coffee_dict, currency):
     print("Coffee Machine")
