@@ -48,4 +48,3 @@ def process_choice(choice, coffee_dict, currency):
     else:
         print("Invalid choice. Please select a valid product.")
         return None
-payment_function(price, currency)
