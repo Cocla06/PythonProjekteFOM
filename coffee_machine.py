@@ -34,4 +34,11 @@ for key, value in coffee_dict.items():
 choice = input("What would you like to order? ")
 
 price = coffee_dict[choice]
-print(f"You selected {choice}. Price: {price}€")
+if choice in coffee_dict:
+    price = coffee_dict[choice]
+    print(f"You selected {choice}. Price: {price}€")
+else:
+    print("Invalid choice. Please select a valid product.")
+
+print(f"Here is your {choice}")
+print(f"The price for your {choice} is {price}")
