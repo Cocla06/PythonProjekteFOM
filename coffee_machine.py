@@ -9,7 +9,7 @@ coffee_dict = {
 print("Coffee Machine")
 print("Select one of the following Options:")
 for key, value in coffee_dict.items():
-    print(f"{key}: {value}€")
+    print(f"{key}: {value} {currency}")
 
 choice = input("What would you like to order? ")
 
