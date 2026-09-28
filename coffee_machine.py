@@ -6,7 +6,12 @@ coffee_dict = {
 }
 # currency --> euro €
 
-for key, value in coffedict.items():
-    print(f"{key}: {value}")
+print("Coffee Machine")
+print("Select one of the following Options:")
+for key, value in coffee_dict.items():
+    print(f"{key}: {value}€")
 
+choice = input("What would you like to order? ")
 
+price = coffee_dict[choice]
+print(f"You selected {choice}. Price: {price}€")
