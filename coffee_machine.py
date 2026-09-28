@@ -12,7 +12,7 @@ coffee_dict = {
 currency = "€"
 
 # Funtion for payment
-def payment_function(preis):
+def payment_function(preis, currency):
     print("Your total is " + preis + currency + ".")
     print("Payment is possible with following coins:")
     print("0.10, 0.20, 0.50, 1.0, 2.0")
@@ -41,4 +41,4 @@ else:
     print("Invalid choice. Please select a valid product.")
 
 print(f"Here is your {choice}")
-payment_function(price)
+payment_function(price, currency)
