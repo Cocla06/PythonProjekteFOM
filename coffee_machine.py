@@ -13,7 +13,7 @@ currency = "€"
 
 # Funtion for payment
 def payment_function():
-    print("Your total is " + preis + ".")
+    print("Your total is " + preis + currency + ".")
     print("Payment is possible with following coins:")
     print("0.10, 0.20, 0.50, 1.0, 2.0")
 
