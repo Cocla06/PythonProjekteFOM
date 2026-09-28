@@ -26,19 +26,24 @@ coffee_dict = {
 
 # currency --> euro €
 
-print("Coffee Machine")
-print("Select one of the following Options:")
-for key, value in coffee_dict.items():
-    print(f"{key}: {value} {currency}")
+def print_menu(coffee_dict, currency):
+    print("Coffee Machine")
+    print("Select one of the following Options:")
+    for key, value in coffee_dict.items():
+        print(f"{key}: {value} {currency}")
 
-choice = input("What would you like to order? ")
 
-price = coffee_dict[choice]
-if choice in coffee_dict:
-    price = coffee_dict[choice]
-    print(f"You selected {choice}. Price: {price}€")
-else:
-    print("Invalid choice. Please select a valid product.")
+def get_user_choice():
+    return input("What would you like to order? ")
 
-print(f"Here is your {choice}")
+
+def process_choice(choice, coffee_dict, currency):
+    if choice in coffee_dict:
+        price = coffee_dict[choice]
+        print(f"You selected {choice}. Price: {price}{currency}")
+        print(f"Here is your {choice}")
+        return price
+    else:
+        print("Invalid choice. Please select a valid product.")
+        return None
 payment_function(price, currency)
